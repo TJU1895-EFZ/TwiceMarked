@@ -1,0 +1,4 @@
+node_modules/
+tsconfig.tsbuildinfo
+*.local
+.DS_Store

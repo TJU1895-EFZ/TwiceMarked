@@ -1,0 +1,173 @@
+[
+  {
+    "id": "event_dm_grave_stone",
+    "nodeId": "dragonmount",
+    "kind": "clue",
+    "titleZh": "无字墓碑",
+    "textZh": "山坡背面立着一块被风磨平的墓碑。碑上的刻痕像一次未完成的裁定。",
+    "effects": { "grantFragment": "fragment_maiden_riverlands", "interpretationPoints": 1 },
+    "onceOnly": true
+  },
+  {
+    "id": "event_dm_shepherd",
+    "nodeId": "dragonmount",
+    "kind": "companion",
+    "titleZh": "放羊的老妇",
+    "textZh": "老妇说她也曾在同样的山坡上听过风里的声音。她愿意同行一段。",
+    "effects": { "fame": 1, "axisDelta": { "axis": "stoneHeart", "delta": -1 } },
+    "onceOnly": true
+  },
+  {
+    "id": "event_dm_shadow_whisper",
+    "nodeId": "dragonmount",
+    "kind": "shadow_temptation",
+    "titleZh": "风中的低语",
+    "textZh": "风里有一个声音说：预言不过是别人写好的合同。撕了它。",
+    "effects": { "shadow": 2, "fame": 1 },
+    "onceOnly": true
+  },
+  {
+    "id": "event_dm_aiel_fragment",
+    "nodeId": "dragonmount",
+    "kind": "variant_fragment",
+    "titleZh": "艾尔商队的羊皮纸",
+    "textZh": "路过商队遗落一张羊皮纸：艾尔版本的诞生预言——持矛的少女。",
+    "effects": { "grantFragment": "fragment_aiel_spear_maiden" },
+    "onceOnly": true
+  },
+  {
+    "id": "event_tr_ferryman",
+    "nodeId": "tworivers",
+    "kind": "companion",
+    "titleZh": "摆渡人",
+    "textZh": "摆渡人认得你的养父。他说：名字是船，渡过去就不再是你上船时的样子。",
+    "effects": { "interpretationPoints": 1, "debt": 1 },
+    "onceOnly": true
+  },
+  {
+    "id": "event_tr_mother_river",
+    "nodeId": "tworivers",
+    "kind": "cost",
+    "titleZh": "河心的倒影",
+    "textZh": "俯身看河水的人，会被河水看回来。有人在此失去了一只鞋、一段童年。",
+    "effects": { "keyFlag": "tears", "crack": 1 },
+    "onceOnly": true
+  },
+  {
+    "id": "event_tr_forge_secret",
+    "nodeId": "tworivers",
+    "kind": "clue",
+    "titleZh": "匠行会的锁链图",
+    "textZh": "行会密库里有一张图：一人打断锁链，一人重铸锁链。图的边角烧焦了。",
+    "effects": { "grantFragment": "fragment_chain_breaker" },
+    "onceOnly": true
+  },
+  {
+    "id": "event_tr_shadow_deal",
+    "nodeId": "tworivers",
+    "kind": "shadow_temptation",
+    "titleZh": "夜里的估价",
+    "textZh": "梦里有人给你估价：一次裁定，换一次改写。梦醒后枕边有一片黑鳞。",
+    "effects": { "shadow": 2, "shadowShard": 1 },
+    "onceOnly": true
+  },
+  {
+    "id": "event_aw_fire_dance",
+    "nodeId": "aiel_wilds",
+    "kind": "companion",
+    "titleZh": "火圈里的歌者",
+    "textZh": "歌者唱出你从未听过、却张口能接的句子。她朝你伸出手。",
+    "effects": { "fame": 1, "grantFragment": "fragment_old_blood" },
+    "onceOnly": true
+  },
+  {
+    "id": "event_aw_bone_flute",
+    "nodeId": "aiel_wilds",
+    "kind": "cost",
+    "titleZh": "骨笛",
+    "textZh": "吹奏骨笛要消耗一段记忆作为回声。笛声响起时，你想不起一个人的脸。",
+    "effects": { "keyFlag": "memory", "axisDelta": { "axis": "dawnBurn", "delta": 1 } },
+    "onceOnly": true
+  },
+  {
+    "id": "event_aw_memory_trial",
+    "nodeId": "aiel_wilds",
+    "kind": "clue",
+    "titleZh": "前世之井",
+    "textZh": "井水映出的不是你。井底的声音说：那才是你。",
+    "effects": { "grantFragment": "fragment_dragon_twin_fate", "crack": 1 },
+    "onceOnly": true
+  },
+  {
+    "id": "event_aw_aiel_blood_fragment",
+    "nodeId": "aiel_wilds",
+    "kind": "variant_fragment",
+    "titleZh": "血中之血抄本",
+    "textZh": "艾尔萨满把抄本塞给你：血中之血记得一切前世。",
+    "effects": { "grantFragment": "fragment_aiel_blood_of_blood" },
+    "onceOnly": true
+  },
+  {
+    "id": "event_ww_empty_chair",
+    "nodeId": "wave_watchers",
+    "kind": "cost",
+    "titleZh": "空椅",
+    "textZh": "守望者大厅里有一把永远空着的椅子。名录最后一页写着缺席者的名字。",
+    "effects": { "keyFlag": "tears", "grantFragment": "fragment_five_riders" },
+    "onceOnly": true
+  },
+  {
+    "id": "event_ww_lighthouse_kept",
+    "nodeId": "wave_watchers",
+    "kind": "clue",
+    "titleZh": "灯房日志",
+    "textZh": "日志记载：五骑者出发那夜，灯塔同时亮了五次，只灭了四次。",
+    "effects": { "grantFragment": "fragment_shayol_ghol_blood", "interpretationPoints": 1 },
+    "onceOnly": true
+  },
+  {
+    "id": "event_ww_signal_horn",
+    "nodeId": "wave_watchers",
+    "kind": "shadow_temptation",
+    "titleZh": "禁用的号角",
+    "textZh": "号角说：吹响它，归来的人数可以改变。代价写在号口上，字很小。",
+    "effects": { "shadow": 2, "fame": 1, "crack": 1 },
+    "onceOnly": true
+  },
+  {
+    "id": "event_ww_shadow_mirror",
+    "nodeId": "wave_watchers",
+    "kind": "variant_fragment",
+    "titleZh": "雾中之镜",
+    "textZh": "镜中的人向你下跪，膝下是一座水晶王座。埃萨尼克的轮回书残页贴在镜背。",
+    "effects": { "grantFragment": "fragment_esaneth_reincarnation" },
+    "onceOnly": true
+  },
+  {
+    "id": "event_sg_blackrock_altar",
+    "nodeId": "shayol_ghol",
+    "kind": "clue",
+    "titleZh": "黑岩祭坛",
+    "textZh": "祭坛上的凹槽恰好盛得下一只碗。碑文：血染黑岩，黎明两次。",
+    "effects": { "grantFragment": "fragment_sword_crown" },
+    "onceOnly": true
+  },
+  {
+    "id": "event_sg_crystal_vision",
+    "nodeId": "shayol_ghol",
+    "kind": "shadow_temptation",
+    "titleZh": "水晶王座的幻象",
+    "textZh": "幻象里你坐在王座上，世界秩序井然，只是没有人再做梦。",
+    "effects": { "shadow": 1, "axisDelta": { "axis": "stoneHeart", "delta": 1 } },
+    "onceOnly": true
+  },
+  {
+    "id": "event_sg_last_whisper",
+    "nodeId": "shayol_ghol",
+    "kind": "companion",
+    "titleZh": "最后一缕耳语",
+    "textZh": "所有裁定过的人的声音在这里汇合：合同不能撕毁，只能决定如何履行。",
+    "effects": { "interpretationPoints": 1 },
+    "onceOnly": true
+  }
+]

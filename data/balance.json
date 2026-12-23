@@ -1,0 +1,21 @@
+{
+  "actionPointsPerNode": 3,
+  "interpretationStart": 2,
+  "interpretationMax": 3,
+  "interpretationRegenPerNode": 1,
+  "debtMax": 8,
+  "shadowMax": 10,
+  "crackMax": 10,
+  "axisMin": -5,
+  "axisMax": 5,
+  "fameMin": -5,
+  "fameMax": 5,
+  "heronMax": 2,
+  "dragonMax": 2,
+  "shadowCoverThreshold": 8,
+  "deniedCoreThreshold": 2,
+  "burnRebirthAxisMin": 4,
+  "burnRebirthCrackMin": 7,
+  "lightRedemptionShadowMax": 4,
+  "painRedemptionCrackMin": 5
+}

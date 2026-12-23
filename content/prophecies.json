@@ -1,0 +1,215 @@
+[
+  {
+    "id": "prophecy_dragon_twin_fate",
+    "title": "真龙双重宿命",
+    "source": "残卷·龙誓篇（原创化改写）",
+    "type": "core",
+    "core": true,
+    "textZh": "两次为生，两次为死。承担者两度戴上王冠，也两度倒下。",
+    "tags": ["core", "twin_fate"],
+    "interpretations": {
+      "literal": { "debt": 1, "mark": "fragment_dragon_twin_fate" },
+      "metaphor": { "costInterpretation": 1, "debt": 1, "crack": 1, "unlockAxis": "dawn" },
+      "refused": { "shadow": 2, "debt": 2, "deniedCore": 1, "shadowShard": 1 }
+    }
+  },
+  {
+    "id": "prophecy_birth_dragonmount",
+    "title": "龙山山坡的诞生",
+    "source": "cycles 残篇·始章（原创化改写）",
+    "type": "birth",
+    "core": false,
+    "textZh": "他将生于龙山山坡，由一位未嫁之女诞下。",
+    "tags": ["birth", "dragonmount", "maiden"],
+    "interpretations": {
+      "literal": { "debt": 1, "mark": "fragment_maiden_riverlands" },
+      "metaphor": { "costInterpretation": 1, "debt": 1, "crack": 1, "unlockAxis": "dawn" },
+      "cultural": { "requires": "fragment_aiel_spear_maiden", "debt": 1, "shadowShard": 1, "unlockRoute": "spear_maiden" },
+      "refused": { "shadow": 2, "crack": 2, "fame": -1, "shadowShard": 1 }
+    }
+  },
+  {
+    "id": "prophecy_unmarried_maiden",
+    "title": "未嫁之女",
+    "source": "cycles 残篇·始章（原创化改写）",
+    "type": "birth",
+    "core": false,
+    "textZh": "生育者不曾嫁人，她的名字被河水带走。",
+    "tags": ["birth", "maiden"],
+    "interpretations": {
+      "literal": { "debt": 1, "mark": "fragment_maiden_riverlands" },
+      "metaphor": { "costInterpretation": 1, "debt": 1, "crack": 1, "unlockAxis": "dawn" },
+      "cultural": { "requires": "fragment_aiel_spear_maiden", "debt": 1, "shadowShard": 1, "unlockRoute": "spear_maiden" },
+      "refused": { "shadow": 2, "crack": 2, "fame": -1, "shadowShard": 1 }
+    }
+  },
+  {
+    "id": "prophecy_old_blood",
+    "title": "古老血脉 / 旧血",
+    "source": "艾尔口诵史（原创化改写）",
+    "type": "birth",
+    "core": false,
+    "textZh": "旧血仍在流动，血中之血将记起自己的名字。",
+    "tags": ["old_blood", "lineage"],
+    "interpretations": {
+      "literal": { "debt": 1, "mark": "fragment_old_blood" },
+      "metaphor": { "costInterpretation": 1, "debt": 1, "crack": 1, "unlockAxis": "stone" },
+      "cultural": { "requires": "fragment_aiel_blood_of_blood", "debt": 1, "shadowShard": 1, "unlockRoute": "blood_of_blood" },
+      "refused": { "shadow": 2, "crack": 2, "fame": -1, "shadowShard": 1 }
+    }
+  },
+  {
+    "id": "prophecy_two_herons",
+    "title": "两次苍鹭",
+    "source": "两河渔歌（原创化改写）",
+    "type": "mark",
+    "core": false,
+    "textZh": "苍鹭两度掠过水面：第一次选定道路，第二次喊出名字。",
+    "tags": ["mark", "heron"],
+    "interpretations": {
+      "literal": { "debt": 1 },
+      "metaphor": { "costInterpretation": 1, "debt": 1, "crack": 1, "unlockAxis": "dawn" },
+      "refused": { "shadow": 2, "crack": 2, "fame": -1, "shadowShard": 1 }
+    }
+  },
+  {
+    "id": "prophecy_two_dragons",
+    "title": "两次龙",
+    "source": "残卷·龙誓篇（原创化改写）",
+    "type": "mark",
+    "core": false,
+    "textZh": "龙两度睁眼：第一次吞下前世，第二次付尽代价。",
+    "tags": ["mark", "dragon"],
+    "interpretations": {
+      "literal": { "debt": 1 },
+      "metaphor": { "costInterpretation": 1, "debt": 1, "crack": 1, "unlockAxis": "burn" },
+      "refused": { "shadow": 2, "crack": 2, "fame": -1, "shadowShard": 1 }
+    }
+  },
+  {
+    "id": "prophecy_shayol_ghol_blood",
+    "title": "血染沙约尔古尔",
+    "source": "黑岩碑铭（原创化改写）",
+    "type": "core",
+    "core": true,
+    "textZh": "黑岩必被血染，黎明将到来两次：一次哀悼，一次新生。",
+    "tags": ["core", "shayol_ghol", "blood"],
+    "interpretations": {
+      "literal": { "debt": 1, "mark": "fragment_shayol_ghol_blood" },
+      "metaphor": { "costInterpretation": 1, "debt": 1, "crack": 1, "unlockAxis": "burn" },
+      "refused": { "shadow": 2, "debt": 2, "deniedCore": 1, "shadowShard": 1 }
+    }
+  },
+  {
+    "id": "prophecy_five_riders",
+    "title": "五人骑出，四人归来",
+    "source": "海浪守望者名录（原创化改写）",
+    "type": "core",
+    "core": true,
+    "textZh": "五骑者出发，四骑者归来；缺席者的座位上空无一人，哀悼由此而生。",
+    "tags": ["core", "riders", "mourning"],
+    "interpretations": {
+      "literal": { "debt": 1, "mark": "fragment_five_riders" },
+      "metaphor": { "costInterpretation": 1, "debt": 1, "crack": 1, "keyFlag": "tears" },
+      "refused": { "shadow": 2, "debt": 2, "deniedCore": 1, "shadowShard": 1 }
+    }
+  },
+  {
+    "id": "prophecy_chain_breaker",
+    "title": "锁链破坏者与锻造者",
+    "source": "两河匠行会密卷（原创化改写）",
+    "type": "birth",
+    "core": false,
+    "textZh": "一人打断锁链，一人重铸锁链；同一双手，两种命运。",
+    "tags": ["path", "chain"],
+    "interpretations": {
+      "literal": { "debt": 1, "mark": "fragment_chain_breaker" },
+      "metaphor": { "costInterpretation": 1, "debt": 1, "crack": 1, "unlockAxis": "stone" },
+      "refused": { "shadow": 2, "crack": 2, "fame": -1, "shadowShard": 1 }
+    }
+  },
+  {
+    "id": "prophecy_earth_one",
+    "title": "大地一体",
+    "source": "石心经（原创化改写）",
+    "type": "cost",
+    "core": false,
+    "textZh": "石心记起泪水，火魂记起爱；大地因此完整。",
+    "tags": ["earth", "stone", "fire"],
+    "interpretations": {
+      "literal": { "debt": 1, "axisDelta": { "axis": "stoneHeart", "delta": 1 } },
+      "metaphor": { "costInterpretation": 1, "debt": 1, "crack": 1, "unlockAxis": "fire" },
+      "refused": { "shadow": 2, "crack": 2, "fame": -1, "shadowShard": 1 }
+    }
+  },
+  {
+    "id": "prophecy_sword_crown",
+    "title": "剑之冠",
+    "source": "战争号角残谱（原创化改写）",
+    "type": "core",
+    "core": true,
+    "textZh": "犁破大地之日，战争号角齐鸣；最后的战争面对暗影。",
+    "tags": ["core", "war", "crown"],
+    "interpretations": {
+      "literal": { "debt": 1, "mark": "fragment_sword_crown" },
+      "metaphor": { "costInterpretation": 1, "debt": 1, "crack": 1, "unlockAxis": "burn" },
+      "refused": { "shadow": 2, "debt": 2, "deniedCore": 1, "shadowShard": 1 }
+    }
+  },
+  {
+    "id": "prophecy_first_breath",
+    "title": "龙山山坡第一口气",
+    "source": "吉塔拉直接预言（原创化改写）",
+    "type": "birth",
+    "core": false,
+    "textZh": "龙山山坡上的第一口气，即是契约的第一枚齿痕。",
+    "tags": ["birth", "direct_prophecy"],
+    "interpretations": {
+      "literal": { "debt": 1, "interpretationPoints": 1 },
+      "metaphor": { "costInterpretation": 1, "debt": 1, "crack": 1, "unlockAxis": "dawn" },
+      "refused": { "shadow": 2, "crack": 2, "fame": -1, "shadowShard": 1 }
+    }
+  },
+  {
+    "id": "prophecy_esaneth_reincarnation",
+    "title": "向水晶王座下跪",
+    "source": "埃萨尼克轮回书（原创化改写）",
+    "type": "cultural",
+    "core": false,
+    "textZh": "轮回尽头，王冠将向水晶王座低头；顺从者得秩序，拒绝者得自由。",
+    "tags": ["esaneth", "reincarnation"],
+    "interpretations": {
+      "literal": { "debt": 1, "mark": "fragment_esaneth_reincarnation" },
+      "metaphor": { "costInterpretation": 1, "debt": 1, "crack": 1, "unlockAxis": "stone" },
+      "refused": { "shadow": 2, "crack": 2, "fame": -1, "shadowShard": 1 }
+    }
+  },
+  {
+    "id": "prophecy_aiel_spear_maiden",
+    "title": "持矛少女（艾尔变体）",
+    "source": "艾尔口诵史（原创化改写）",
+    "type": "cultural",
+    "core": false,
+    "textZh": "艾尔人说：诞下他的不是待嫁的少女，而是持矛的猎手。",
+    "tags": ["aiel", "variant", "maiden"],
+    "interpretations": {
+      "literal": { "debt": 1, "mark": "fragment_aiel_spear_maiden" },
+      "metaphor": { "costInterpretation": 1, "debt": 1, "crack": 1, "unlockAxis": "fire" },
+      "refused": { "shadow": 2, "crack": 2, "fame": -1, "shadowShard": 1 }
+    }
+  },
+  {
+    "id": "prophecy_aiel_blood_of_blood",
+    "title": "血中之血（艾尔变体）",
+    "source": "艾尔口诵史（原创化改写）",
+    "type": "cultural",
+    "core": false,
+    "textZh": "艾尔人说：不是血记得血脉，而是血中之血记得一切前世。",
+    "tags": ["aiel", "variant", "old_blood"],
+    "interpretations": {
+      "literal": { "debt": 1, "mark": "fragment_aiel_blood_of_blood" },
+      "metaphor": { "costInterpretation": 1, "debt": 1, "crack": 1, "unlockAxis": "burn" },
+      "refused": { "shadow": 2, "crack": 2, "fame": -1, "shadowShard": 1 }
+    }
+  }
+]

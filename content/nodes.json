@@ -1,0 +1,203 @@
+[
+  {
+    "id": "dragonmount",
+    "order": 1,
+    "titleZh": "龙山山坡",
+    "introZh": "风从两河方向吹来。山坡上的草叶倒伏如跪拜。出生裁定在此：如何解释“未嫁之女”？",
+    "eventCardIds": [
+      "event_dm_grave_stone",
+      "event_dm_shepherd",
+      "event_dm_shadow_whisper",
+      "event_dm_aiel_fragment"
+    ],
+    "prophecyCardIds": ["prophecy_birth_dragonmount", "prophecy_dragon_twin_fate"],
+    "specialActions": [
+      {
+        "id": "sa_dm_set_path",
+        "label": "定路径",
+        "actionKind": "ritual",
+        "descZh": "在苍鹭第一次掠过时选定主路线。苍鹭印记 +1，锁定一条道路。",
+        "effects": { "debt": 1 },
+        "grantMark": "heron"
+      },
+      {
+        "id": "sa_dm_obey",
+        "label": "顺从",
+        "actionKind": "obey",
+        "descZh": "接受出生的安排，不追问。",
+        "effects": { "debt": 1, "axisDelta": { "axis": "stoneHeart", "delta": 1 } }
+      },
+      {
+        "id": "sa_dm_defy",
+        "label": "反抗",
+        "actionKind": "defy",
+        "descZh": "对出生裁定怒声质疑。",
+        "effects": { "shadow": 1, "fame": 1, "axisDelta": { "axis": "stoneHeart", "delta": -1 } }
+      }
+    ]
+  },
+  {
+    "id": "tworivers",
+    "order": 2,
+    "titleZh": "两河",
+    "introZh": "河水把名字带走，又把名字送来。旧血在此养育长大——接受塔姆·亚瑟的身份，还是只做一个摆渡人的养子？",
+    "eventCardIds": [
+      "event_tr_ferryman",
+      "event_tr_mother_river",
+      "event_tr_forge_secret",
+      "event_tr_shadow_deal"
+    ],
+    "prophecyCardIds": ["prophecy_old_blood", "prophecy_sword_crown"],
+    "specialActions": [
+      {
+        "id": "sa_tr_set_path",
+        "label": "定路径",
+        "actionKind": "ritual",
+        "descZh": "若苍鹭印记未满，可在此第一次定路径。苍鹭印记 +1。",
+        "effects": { "debt": 1 },
+        "grantMark": "heron"
+      },
+      {
+        "id": "sa_tr_accept_identity",
+        "label": "接受塔姆·亚瑟身份",
+        "actionKind": "ritual",
+        "descZh": "承认旧血的名字。石心倾向 +1。",
+        "effects": { "debt": 1, "axisDelta": { "axis": "stoneHeart", "delta": 1 }, "mark": "fragment_old_blood" }
+      },
+      {
+        "id": "sa_tr_reject_identity",
+        "label": "拒绝旧血之名",
+        "actionKind": "defy",
+        "descZh": "只做摆渡人的孩子。火魂倾向 +1，获得泪水标记。",
+        "effects": { "shadow": 1, "axisDelta": { "axis": "stoneHeart", "delta": -1 }, "keyFlag": "tears" }
+      }
+    ]
+  },
+  {
+    "id": "aiel_wilds",
+    "order": 3,
+    "titleZh": "艾尔荒原",
+    "introZh": "荒原上的风带着铁锈味。艾尔人围火而歌：血中之血将记起前世。接受前世记忆，龙印记在此落下第一枚。",
+    "eventCardIds": [
+      "event_aw_fire_dance",
+      "event_aw_bone_flute",
+      "event_aw_memory_trial",
+      "event_aw_aiel_blood_fragment"
+    ],
+    "prophecyCardIds": ["prophecy_chain_breaker", "prophecy_two_herons"],
+    "specialActions": [
+      {
+        "id": "sa_aw_accept_memory",
+        "label": "接受前世记忆",
+        "actionKind": "ritual",
+        "descZh": "让前世的记忆灌入。龙印记 +1，获得知识，但失去部分自我。",
+        "effects": { "debt": 1, "fame": 1, "axisDelta": { "axis": "dawnBurn", "delta": 1 }, "keyFlag": "memory" },
+        "grantMark": "dragon"
+      },
+      {
+        "id": "sa_aw_refuse_memory",
+        "label": "拒绝记忆灌注",
+        "actionKind": "defy",
+        "descZh": "守住自我。暗影 +1，裂痕 +1。",
+        "effects": { "shadow": 1, "crack": 1 }
+      },
+      {
+        "id": "sa_aw_proclaim",
+        "label": "公开宣告",
+        "actionKind": "proclaim",
+        "descZh": "在艾尔人的火圈中央报出自己的名字。威名 +1。",
+        "effects": { "fame": 1, "crack": 1 }
+      }
+    ]
+  },
+  {
+    "id": "wave_watchers",
+    "order": 4,
+    "titleZh": "海浪守望者",
+    "introZh": "悬崖上的守望者数着海平线上的帆。五骑者出发，四骑者归来。在这里公开宣告身份，苍鹭的第二枚印记落下。",
+    "eventCardIds": [
+      "event_ww_empty_chair",
+      "event_ww_lighthouse_kept",
+      "event_ww_signal_horn",
+      "event_ww_shadow_mirror"
+    ],
+    "prophecyCardIds": ["prophecy_five_riders", "prophecy_earth_one"],
+    "specialActions": [
+      {
+        "id": "sa_ww_proclaim",
+        "label": "公开宣告身份",
+        "actionKind": "proclaim",
+        "descZh": "对全体守望者宣告真名。苍鹭印记 +1，威名 +2，触发五骑者事件。",
+        "effects": { "debt": 1, "fame": 2, "keyFlag": "tears" },
+        "grantMark": "heron"
+      },
+      {
+        "id": "sa_ww_hide",
+        "label": "隐匿身份",
+        "actionKind": "defy",
+        "descZh": "在宣告前夜逃入雾中。暗影 +2。",
+        "effects": { "shadow": 2 }
+      },
+      {
+        "id": "sa_ww_mourn",
+        "label": "为缺席者守夜",
+        "actionKind": "ritual",
+        "descZh": "在空椅旁坐到黎明。获得哀悼，火魂倾向 +1。",
+        "effects": { "axisDelta": { "axis": "stoneHeart", "delta": -1 }, "interpretationPoints": 1 }
+      }
+    ]
+  },
+  {
+    "id": "shayol_ghol",
+    "order": 5,
+    "titleZh": "沙约尔古尔",
+    "introZh": "黑岩如断剑插向天空。血染黑岩、黎明两次——终局在此。四印记集齐者方可入门。",
+    "eventCardIds": [
+      "event_sg_blackrock_altar",
+      "event_sg_crystal_vision",
+      "event_sg_last_whisper"
+    ],
+    "prophecyCardIds": ["prophecy_shayol_ghol_blood", "prophecy_two_dragons"],
+    "specialActions": [
+      {
+        "id": "sa_sg_pay_blood",
+        "label": "付出：血",
+        "actionKind": "ritual",
+        "descZh": "龙第二次印记的必付代价之一。",
+        "effects": { "keyFlag": "blood", "debt": 1 },
+        "grantMark": "dragon"
+      },
+      {
+        "id": "sa_sg_pay_tears",
+        "label": "付出：泪",
+        "actionKind": "ritual",
+        "descZh": "龙第二次印记的必付代价之一。",
+        "effects": { "keyFlag": "tears", "debt": 1 },
+        "grantMark": "dragon"
+      },
+      {
+        "id": "sa_sg_pay_love",
+        "label": "付出：爱",
+        "actionKind": "ritual",
+        "descZh": "龙第二次印记的必付代价之一。",
+        "effects": { "keyFlag": "love", "debt": 1 },
+        "grantMark": "dragon"
+      },
+      {
+        "id": "sa_sg_pay_memory",
+        "label": "付出：记忆",
+        "actionKind": "ritual",
+        "descZh": "龙第二次印记的必付代价之一。",
+        "effects": { "keyFlag": "memory", "debt": 1 },
+        "grantMark": "dragon"
+      },
+      {
+        "id": "sa_sg_kneel",
+        "label": "向水晶王座下跪",
+        "actionKind": "ritual",
+        "descZh": "埃萨尼克路线的终局选择。",
+        "effects": {}
+      }
+    ]
+  }
+]
